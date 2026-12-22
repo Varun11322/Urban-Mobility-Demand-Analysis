@@ -92,6 +92,9 @@ Potentially unusual records were flagged for investigation rather than automatic
 
 ## 8. Power BI Dashboard
 
+
+![Urban Mobility Power BI Dashboard](images/powerbi_dashboard.png)
+
 The interactive dashboard provides an overview of taxi demand and trip patterns through:
 
 - KPI cards for total trips, total recorded charges, average charge, and average valid trip distance.
@@ -99,7 +102,7 @@ The interactive dashboard provides an overview of taxi demand and trip patterns 
 - Borough-wise trip demand.
 - Monthly trip comparison.
 - Payment method distribution.
-- Slicers for month, day type, borough, and payment method.
+- Slicer for month.
 
 ## 9. Project Structure
 
